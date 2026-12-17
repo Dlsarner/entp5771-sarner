@@ -6,7 +6,7 @@ Data: `responses.csv`. Instrument: yes/no demand, one PORTALO, maximum price inc
 
 | | Count |
 |---|---|
-| Rows in the raw Google Forms export | 27 |
+| Rows in the raw Google Forms export | 47 |
 | Genuine rows | 26 |
 | Failed the screen, dropped | 5 |
 | Flagged but kept | 6 (see below) |
