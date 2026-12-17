@@ -1,61 +1,33 @@
-# ENTP 5771 — «your name»
+# ENTP 5771: PORTALO
 
-**Product I am analyzing:** «fill this in during Week 2»
-**Path:** «A — campaign I found / B — my own venture»
+**My call: pivot. I recommend the PORTALO team order about 800 units for backers instead of 1,000, and decide on the 245 retail units only after a deposit test with surf parents.** (Path A: a campaign someone else runs.)
 
----
+**Product:** PORTALO, a hand-pumped, pressurized portable water sprayer for rinsing sand and salt off feet, gear and kids (Kickstarter, 755+ backers, about $51).
 
-This repository holds one semester of work on one question: **is this product worth doing?**
+## The final
 
-By December it will contain a demand curve estimated from data you collected, a profit model
-built on costs you researched, a competitive analysis against a real rival, and a recommendation
-you can defend. Right now it contains empty folders. That is the point — you are going to fill
-them in order, and at the end the folders *are* the argument.
+- [The bet: six assumptions, and how much I checked](final/the-bet.md)
+- [The four thresholds, and which is nearest](final/thresholds.md)
+- [The call, and the reading behind it](final/the-call.md)
+- [AI supervision log](final/ai-log-final.md)
 
-## Where things go
+## The work, by unit
 
-| Folder | What goes in it | Weeks |
-|---|---|---|
-| `setup/` | Your AI verification, and anything else about tools | 1 |
-| `project/` | The archived product page, why you chose it, your model map | 2–3 |
-| `demand/` | Your survey instrument, raw and cleaned responses, the demand estimate | 4–8 |
-| `profit/` | Cost structure, scale and population, the profit model, sensitivity | 6–9 |
-| `competition/` | The competition instrument, its data, two demand curves, the equilibrium | 10–13 |
-| `final/` | The call | 15 |
-| `ai-log/` | Your prompt-and-response logs — one file per milestone | throughout |
+**Project framing:** [selection](project/selection.md) · [decision](project/decision.md) · [channels](project/channels.md) · [model map](project/model-map.md) · [campaign archive](project/campaign.pdf)
 
-Put files where they belong when you make them. A repository organised at the end is a
-repository reorganised badly.
+**Demand** (Milestone I): [instrument](demand/instrument.md) · [instrument notes](demand/instrument-notes.md) · [recruiting](demand/recruiting.md) · [funnel](demand/funnel.md) · [cleaning](demand/cleaning.md) · [curve](demand/curve.md) · [comparison with the campaign](demand/comparison.md) · [responses](demand/responses.csv) · [AI log](demand/ai-log-milestone1.md)
 
-## Committing
+**Profit** (Milestone II): [cost structure](profit/cost-structure.md) · [inputs](profit/inputs.md) · [profit model](profit/profit-model.md) · [sensitivity](profit/sensitivity.md) · [acquisition](profit/acquisition.md) · [next question](profit/next-question.md) · [AI log](profit/ai-log-milestone2.md)
 
-You do not need to know git. Everything here can be done in the browser: open a folder, click
-**Add file**, upload or create, write a one-line message, commit.
+**Competition:** [instrument](competition/instrument.md) · [rival profile](competition/rival-profile.md) · [best responses](competition/best-response.md)
 
-**If you would rather work on your own machine**, use
-[GitHub Desktop](https://desktop.github.com) rather than the command line. It signs in through
-your browser, so there is no token to create — clone the repository, work in the folder, then
-commit and push from the app. Fetch before you start if you have also been editing on the
-website.
+## The two surveys
 
-**Commit as you go, not at the end.** Not because commit counts are graded — they are not — but
-because a repository that accumulates is one you can look back through when a number stops making
-sense in November, and a repository that appears in one lump on the last night is not.
+- **Survey one (demand):** 21 usable responses from 26 genuine (5 screened out), collected 30 September to 29 October 2026, 18 of them at Torrance Beach on 29 October. Each person gave their maximum price for one PORTALO, including shipping, as a single purchase over a 12-month period.
+- **Survey two (competition):** no committed data. best-response.md uses the book's parameters, and the competitor threshold in final/thresholds.md is labelled as assumed for that reason.
 
-A repository with no commits cannot be graded.
+## Known gaps
 
-## The AI log
-
-Every milestone includes a log of the prompts you used and the responses you acted on. It is
-graded on **supervision**, not on whether you used AI — you are expected to.
-
-Good supervision looks like: checking a tool against a known answer before trusting it; noticing
-a result that looks wrong and finding out why; rejecting an answer and saying what was wrong with
-it. Include the dead ends. A log with no wrong turns in it is either a lie or a sign you were not
-looking.
-
-## Keep private
-
-Set your copy to **Private** when you create it, and keep it that way. It will contain survey
-responses from real people. Do not make it public, and do not commit anyone's name, email address, or anything else
-that could identify them — strip those columns before you commit any dataset.
+- The Week 6 file profit/scale.md was never committed. Its figures are restated in profit/inputs.md.
+- profit/funnel.md is the uncorrected Week 6 funnel. The correct one is demand/funnel.md.
+- No survey file contains names or emails. The form collected neither, and responses.csv keeps only dates.
